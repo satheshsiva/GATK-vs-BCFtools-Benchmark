@@ -1,0 +1,30 @@
+```gitignore
+# Large genomic reference, alignment, and variant archives
+*.fa
+*.fai
+*.dict
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+*.bcf
+*.bed
+*.bed.gz
+
+# Intermediate working directories
+data/
+ref/
+results/isec_gatk_vs_bcftools/
+results/giab_eval/
+results/clinical_compare/
+
+# OS, editor, and environment artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.Rhistory
+.RData
+__pycache__/
